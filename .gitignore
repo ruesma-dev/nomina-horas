@@ -1,0 +1,21 @@
+# .gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.vscode/
+
+# secrets
+.env
+
+# outputs
+output/
+
+# inputs locales (plantillas Cegid del mes)
+input/
+
+# OS
+.DS_Store
+Thumbs.db
