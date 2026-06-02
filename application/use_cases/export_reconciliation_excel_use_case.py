@@ -82,6 +82,11 @@ class ExportReconciliationExcelUseCase:
                 continue
             tpl = m.template_row
             sig = m.sigrid_worker
+            # Clave estable: emp.ide si tiene ficha; reside_key si no.
+            # Asi el enrichment downstream (que cruza por sigrid_emp_ide con
+            # grouped_df.emp_ide=emp_ref=reside_key) siempre encuentra al
+            # trabajador, tenga o no ficha de empleado.
+            sigrid_key = sig.emp_ide if sig.emp_ide is not None else sig.reside_key
             rows.append({
                 "template_path": str(tpl.template_path),
                 "template_sheet": tpl.sheet_name,
@@ -91,7 +96,7 @@ class ExportReconciliationExcelUseCase:
                 "template_apellido2": tpl.apellido2,
                 "template_nombre": tpl.nombre,
                 "template_ccc": tpl.ccc,
-                "sigrid_emp_ide": sig.emp_ide,
+                "sigrid_emp_ide": sigrid_key,
                 "sigrid_dni": sig.dni,
                 "sigrid_nombre_completo": sig.nombre_completo,
                 "sigrid_total_positivas": sig.total_positivas,

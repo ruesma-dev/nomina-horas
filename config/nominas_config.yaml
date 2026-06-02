@@ -244,6 +244,57 @@ convenios:
           - "2026-12-25"
           - "2026-12-31"
 
+    TOMARES:
+      # Calendario laboral municipio de Tomares (Sevilla).
+      # Heredamos festivos nacionales + autonomicos Andalucia (= mismos que
+      # SEVILLA) + dias de cierre de empresa Ruesma (2-ene, 5-ene, 24-dic,
+      # 31-dic), pero CAMBIAMOS las dos fiestas locales:
+      #   - 2025: 19-jun y 5-sep   (BOJA 198/2024, art.46 ET)
+      #   - 2026: 4-jun  y 4-sep   (BOJA 197/2025, art.46 ET)
+      # Diferencia frente a SEVILLA capital: se sustituye 7-may-2025 (Feria
+      # de Sevilla) por 5-sep-2025 (Feria de Tomares); y 22-abr-2026 (Feria
+      # de Sevilla) por 4-sep-2026 (Feria de Tomares). El otro festivo
+      # local coincide (Corpus 19-jun-2025 / 4-jun-2026).
+      holidays_by_year:
+        "2025":
+          - "2025-01-01"
+          - "2025-01-06"
+          - "2025-02-28"
+          - "2025-04-17"
+          - "2025-04-18"
+          - "2025-05-01"
+          - "2025-05-02"
+          - "2025-06-19"
+          - "2025-06-20"
+          - "2025-08-15"
+          - "2025-09-05"
+          - "2025-10-13"
+          - "2025-11-01"
+          - "2025-12-06"
+          - "2025-12-08"
+          - "2025-12-25"
+          - "2025-12-26"
+          - "2025-12-31"
+        "2026":
+          - "2026-01-01"
+          - "2026-01-02"
+          - "2026-01-05"
+          - "2026-01-06"
+          - "2026-02-28"
+          - "2026-04-02"
+          - "2026-04-03"
+          - "2026-05-01"
+          - "2026-06-04"
+          - "2026-08-15"
+          - "2026-09-04"
+          - "2026-10-12"
+          - "2026-11-02"
+          - "2026-12-07"
+          - "2026-12-08"
+          - "2026-12-24"
+          - "2026-12-25"
+          - "2026-12-31"
+
     TOLEDO:
       holidays_by_year:
         "2025": []
